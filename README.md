@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="A cmd window. whoami: bioclaude. about.txt: typefeel. Projects: WinKit, a hundred Windows programs in one window, written in Rust.">
+<img src="assets/header.svg" width="100%" alt="A cmd window. whoami: bioclaude. about.txt: feels. Projects: WinKit, a hundred Windows programs in one window, written in Rust.">
 
 <img src="assets/about.svg" width="100%" alt="systeminfo. OS: Windows, shell: cmd.exe, language: Rust, project: WinKit, pair programmer: Claude, bugs: 0 known, the rest are features, sleep: request timed out.">
 

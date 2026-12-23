@@ -56,9 +56,9 @@ const typed = (n, cmd, sec) => {
   for (let c = 0; c < 53; c++) for (let q = 0; q < 7; q++) if (lit(c, q)) name += r((PAD + c * px).toFixed(1), (top + q * px).toFixed(1), px - 2, px - 2, HI, `class="show" style="animation-delay:${(2.0 + c * 0.018).toFixed(2)}s"`)
   const b = 8.6
   save('header.svg', y(14.6), 'cmd.exe - bioclaude', '', [
-    t(PAD, y(0), 'Typefeel [Version 1.0]', DIM), t(PAD, y(1), '(c) bioclaude. It works on my machine.', DIM),
+    t(PAD, y(0), 'Feels [Version 1.0]', DIM), t(PAD, y(1), '(c) bioclaude. It works on my machine.', DIM),
     typed(2, 'whoami', 0.6), name,
-    typed(b, 'type about.txt', 3.2), at(4.9, t(PAD, y(b + 1), 'typefeel.', OK)),
+    typed(b, 'type about.txt', 3.2), at(4.9, t(PAD, y(b + 1), 'feels.', OK)),
     typed(b + 2.4, 'dir projects', 5.4),
     at(7.0, t(PAD, y(b + 3.4), '<DIR>', DIM) + t(PAD + 9 * CW, y(b + 3.4), 'WinKit', HI) + t(PAD + 20 * CW, y(b + 3.4), 'a hundred Windows programs in one window, Rust', FG)),
     at(7.6, t(PAD, y(b + 5), P, DIM) + r(PAD + 5 * CW, y(b + 5) - 13, CW, 16, HI, 'class="blink"')),
