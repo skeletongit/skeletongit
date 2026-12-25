@@ -58,7 +58,7 @@ const typed = (n, cmd, sec) => {
   save('header.svg', y(14.6), 'cmd.exe - bioclaude', '', [
     t(PAD, y(0), 'Feels [Version 1.0]', DIM), t(PAD, y(1), '(c) bioclaude. It works on my machine.', DIM),
     typed(2, 'whoami', 0.6), name,
-    typed(b, 'type about.txt', 3.2), at(4.9, t(PAD, y(b + 1), 'i feel rust', OK)),
+    typed(b, 'type about.txt', 3.2), at(4.9, t(PAD, y(b + 1), 'I feel rust.', OK)),
     typed(b + 2.4, 'dir projects', 5.4),
     at(7.0, t(PAD, y(b + 3.4), '<DIR>', DIM) + t(PAD + 9 * CW, y(b + 3.4), 'WinKit', HI) + t(PAD + 20 * CW, y(b + 3.4), 'a hundred Windows programs in one window, Rust', FG)),
     at(7.6, t(PAD, y(b + 5), P, DIM) + r(PAD + 5 * CW, y(b + 5) - 13, CW, 16, HI, 'class="blink"')),
